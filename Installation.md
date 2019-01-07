@@ -56,5 +56,5 @@ Build image from Docker:
 Run Docker container:
 
 ```
-> docker run -it --name cs16-server --restart on-failure --env-file ./cs16-server-launcher.env -v /opt/steamcmd:/opt/steamcmd -p 27015:27015/udp cs16-server-launcher cs16-server-launcher start
+> docker run -it --name cs16-server --restart on-failure --env-file ./cs16-server-launcher.env -v c:\steamcmd:/opt/steamcmd -p 27015:27015/udp cs16-server-launcher cs16-server-launcher start
 ```
