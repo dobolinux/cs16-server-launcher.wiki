@@ -12,7 +12,6 @@
 
 And also the following environment variables to edit the cs 1.6 Server Launcher [configuration](https://github.com/dobolinux/cs16-server-launcher/wiki/Configuration) :
 
-* `GSLT`
 * `STEAM_LOGIN` (default `anonymous`)
 * `STEAM_PASSWORD` (default `anonymous`)
 * `UPDATE_EMAIL`
